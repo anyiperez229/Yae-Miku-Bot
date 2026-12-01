@@ -1,4 +1,4 @@
-import {
+nimport {
     proto,
     type BinaryNode,
     isJidGroup,
@@ -518,7 +518,7 @@ export default async function (
         forwardedNewsletterMessageInfo: {
             newsletterJid: global.rcanal,
             newsletterName:
-                '𓈒𓂃 𝚈𝚄𝙺𝙺𝙸 & 𝚈𝙰𝙴 𝙱𝙾𝚃 🍓'
+                '𓈒𓂃ꨄ︎ ꧁༺ 𝓐𝓷𝔂𝓲 𝓔𝓵𝓲𝓽𝓮 ༻꧂'
         }
     };
 
